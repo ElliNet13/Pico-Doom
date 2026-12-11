@@ -15,17 +15,9 @@ the chocolate-doom commit the code was branched off.
 
 The original Chocolate Doom README is [here](README-chocolate.md).
 
-## Pimoroni Pico Display Pack 2.0 / 2.8 (SPI LCD + buttons)
+## The hardware I used
 
-This fork can also run on a plain Raspberry Pi **Pico (RP2040)** or **Pico 2 (RP2350)** with a
-[Pimoroni Pico Display Pack 2.0](https://shop.pimoroni.com/products/pico-display-pack-2-0)
-(or the 2.8" version) plugged on: no VGA board, no wiring. It renders the normal 320x200 game and
-streams it to the 320x240 ST7789 LCD. By default it is stretched to fill the screen at the 4:3 shape
-Doom was designed for (every 5th line doubled), exactly like the original game on a CRT. Use
-`-DDOOM_LCD_ASPECT_CORRECT=OFF` for square pixels with black bars instead.
-
-Everything else is the same game: save/load (stored in flash), demo playback, all cheats, intermissions/finales,
-and I2C multiplayer. Sound isn't needed for the Display Pack, but I2S audio still works if you wire up a DAC (see pins below).
+This fork is built for a Waveshare ST7789V, 240x320 pixels.
 
 ### Quick start
 
