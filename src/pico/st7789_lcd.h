@@ -38,7 +38,7 @@
 #endif
 // set to -1 if the panel has no reset line wired (Display Pack ties it to RUN)
 #ifndef LCD_PIN_RESET
-#define LCD_PIN_RESET -1
+#define LCD_PIN_RESET 21
 #endif
 
 #ifndef LCD_WIDTH
